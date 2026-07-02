@@ -2,7 +2,7 @@ import time
 
 Alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 InputKey = int()
-InputText = str
+InputText = str()
 
 
 
